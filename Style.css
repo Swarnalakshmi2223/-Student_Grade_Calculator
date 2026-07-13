@@ -1,0 +1,93 @@
+body{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+    width: 100vw;
+}
+
+.container{
+
+    flex-direction:column;
+    gap: 20px;
+} 
+
+.card{
+    width: 800px;
+    height: 700px;
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    display:flex;
+    padding: 20px;
+    /* margin-left:7.5%; */
+
+}
+
+h1{
+    text-align:center;
+    margin:20px;
+}
+
+a{
+    text-decoration:none;
+    color:white;
+}
+
+.card_result{
+    background-color:lightgray;
+    color:black;
+    margin-top:20px;
+    height:150px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(106, 105, 105, 0.1);
+    padding:40px;
+}
+
+
+#cls{
+    display:flex;
+    flex-direction:column;
+    gap: 10px;
+}
+
+input{
+    
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+#calculate{
+    background-color: rgb(14, 148, 193);
+    color:white;
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#reset{
+    background-color: rgb(102, 100, 100);
+    color:white;
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#calculate:hover{
+    background-color: rgb(14, 148, 193);
+    color:black;
+    opacity: 0.8;
+   
+}
+
+#reset:hover{
+    background-color: rgb(102, 100, 100);
+    opacity: 0.8;
+    color:black;
+}

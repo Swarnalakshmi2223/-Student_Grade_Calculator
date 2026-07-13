@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Grade Calculator</title>
+
+      
+    <!-- CSS -->
+    <link rel="stylesheet" href="Style.css">
+</head>
+<body>
+    <div class="container">
+    <h1 class="text-center">Student Grade Calculator</h1>
+    <div class="card" id="cls">
+
+        <label class="form-label"><strong>Name:</strong></label>
+        <input type="text" id="name" name="name" placeholder="Enter Student Name" class="form-label p-1" required   pattern="[A-Za-z\s]+" >
+        <div class="error-text" id="name-error"></div>
+    
+
+        <label class="form-label"><strong>English Marks:</strong></label>
+        <input type="number" id="english" placeholder="Enter English Marks" class="form-label p-1" required min="0" max="100">
+
+        <label class="form-label"><strong>Mathematics Marks:</strong></label>
+        <input type="number" id="math" placeholder="Enter Mathematics Marks" class="form-label p-1" required min="0" max="100">
+
+        <label class="form-label"><strong>Science Marks:</strong></label>
+        <input type="number" id="science" placeholder="Enter Science Marks" class="form-label p-1" required min="0" max="100">
+
+          <!-- Error Message -->
+        <p id="error" style="color:red;font-weight:bold;"></p>
+
+        <button id="calculate" class="btn btn-primary mt-3" id="calculate" ><a href="#display-container">Calculate Grade</a></button>
+
+        <button id="reset" class="btn btn-secondary mt-3" type="reset" onclick="clearForm()"><a href="#cls">Reset</a></button>
+
+        
+
+       
+       <div class=" card_result">
+     
+        <div id="display-container"></div>
+
+        </div> 
+ 
+
+    </div>
+    </div>
+ 
+
+    <!--External Js link-->
+    <script src="Script.js"></script>
+
+ 
+
+</body>
+</html>
